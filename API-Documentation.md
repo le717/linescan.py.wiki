@@ -16,3 +16,8 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 
 > Option to raise an `Exception` upon any error. Setting _errorValue_ to `True` will raise exceptions,
 while setting _errorValue_ to `False` or leaving empty will restore default behavior (`return False`)
+
+#### [linescan.debug()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescandebug) ####
+* Parameters:  `scannum=False`
+
+> If _scannum_ is set to `True`, the current number of stored scans will be returned as in integer. For a continually updated value, run inside a loop.
