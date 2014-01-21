@@ -1,3 +1,5 @@
+##### [`linescan.scan()`](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanscanfilename-lineno-endlinenone-encodingnone) #####
+
 #### linescan.scan(_filename_, _lineno_, _endLine=None_, _encoding=None_) ####
 
 > Scan line _lineno_ from a file named _filename_. Specifing  _endLine_ (both implicitly or explicitly)
