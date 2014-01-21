@@ -1,5 +1,3 @@
-## API Documentation ##
-
 #### linescan.scan(_filename_, _lineno_, _endLine=None_, _encoding=None_) ####
 
 > Scan line _lineno_ from a file named _filename_. Specifing  _endLine_ (both implicitly or explicitly)
