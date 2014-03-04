@@ -18,6 +18,6 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 while setting _errorValue_ to `False` or leaving empty will restore default behavior (`return False`)
 
 #### [linescan.debug()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescandebug) ####
-* Parameters:  `scannum=False`
+* Parameters:  `scannum=False, storednum=False`
 
-> If _scannum_ is set to `True`, the current number of stored scans will be returned as in integer. For a continually updated value, run inside a loop.
+> If _scannum_ is set to `True`, the current number of stored scans will be returned as in integer. For a continually updated value, run inside a loop. _storednum_ is an integer value stating how many scans should be stored. This allows the default number of stored scans (namely, `10`) to be changed. Setting _storednum_ to `False` to omitting parameter will reset the value.
