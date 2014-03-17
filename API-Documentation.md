@@ -3,10 +3,11 @@ The API has been intentionally kept simple, making linescan.py easy to use. Exam
 #### [linescan.scan()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanscan) ####
 * Parameters: `filename, lineno, endline=None, encoding=None`
 
-> Scan line _lineno_ from a file named _filename_. Specifying  _endline_ will scan _filename_ from _lineno_ to _endline_. _encoding_ is any [valid encoding](http://docs.python.org/3/library/codecs.html#standard-encodings).
+> Scan line _lineno_ from a file named _filename_. Specifying  _endline_ will scan _filename_ from _lineno_ to _endline_. If _endline_ is the string "end", however, the file will be scanned starting at _lineno_ to the end of the file. _encoding_ is any [valid encoding](http://docs.python.org/3/library/codecs.html#standard-encodings).
 Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `None` or not given.
 
-> **New in v1.1.0: _endLine_ parameter changed to _endline_**
+> **New in v1.1.0: _endLine_ parameter changed to _endline_**  
+> **_endLine_ parameter now accepts string "end"**
 
 #### [linescan.clearscans()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanclearscans) ####
 * Parameters: N/A
