@@ -6,16 +6,20 @@ The API has been intentionally kept simple, making linescan.py easy to use. Exam
 > Scan line _lineno_ from a file named _filename_. Specifying  _endline_ will scan _filename_ from _lineno_ to _endline_. _encoding_ is any [valid encoding](http://docs.python.org/3/library/codecs.html#standard-encodings).
 Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `None` or not given.
 
+> **New in v1.1: _endLine_ parameter changed to _endline_**
+
 #### [linescan.clearscans()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanclearscans) ####
 * Parameters: N/A
 
 > Clear all previously stored readings. Run this if the scans are no longer needed or the maximum number of stored scans (`10`) will not be reached.
 
 #### [linescan.showerrors()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanshowerrors) ####
-* Parameters: `errorValue=False`
+* Parameters: `errorvalue=False`
 
-> Option to raise an `Exception` upon any error. Setting _errorValue_ to `True` will raise exceptions,
-while setting _errorValue_ to `False` or leaving empty will restore default behavior (`return False`)
+> Option to raise an `Exception` upon any error. Setting _errorvalue_ to `True` will raise exceptions,
+while setting _errorvalue_ to `False` or leaving empty will restore default behavior (`return False`)
+
+> **New in v1.1: _errorValue_ parameter changed to _errorvalue_**
 
 #### [linescan.debug()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescandebug) ####
 * Parameters:  `scannum=False, storednum=False, autoclear=True`
