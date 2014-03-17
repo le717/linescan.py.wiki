@@ -7,7 +7,7 @@ The API has been intentionally kept simple, making linescan.py easy to use. Exam
 Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `None` or not given.
 
 > **New in v1.1.0: _endLine_ parameter changed to _endline_**  
-> **_endLine_ parameter now accepts string "end"**
+> **_endline_ parameter now accepts string "end"**
 
 #### [linescan.clearscans()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanclearscans) ####
 * Parameters: N/A
