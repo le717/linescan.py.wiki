@@ -9,6 +9,13 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 > **New in v1.1.0: _endLine_ parameter changed to _endline_**  
 > **_endline_ parameter now accepts string "end"**
 
+#### [linescan.rescan()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanrescan) ####
+* Parameters: `filename=None`
+
+> TODO
+
+> **Added in v1.1.0:**
+
 #### [linescan.clearscans()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanclearscans) ####
 * Parameters: N/A
 
