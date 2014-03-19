@@ -12,7 +12,7 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 #### [linescan.rescan()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanrescan) ####
 * Parameters: `filename=None`
 
-> Update previous scan of _filename_ with changes from disk. TODO
+> Update previous scan of _filename_ with changes from disk. If _filename_ is ommited, all stored files will be rescanned. If _filename_ has not been previously scanned, `False` will be returned unless `Exception` raising has been enabled.
 
 > **New in v1.1.0**
 
