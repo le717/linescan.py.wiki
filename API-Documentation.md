@@ -7,7 +7,6 @@ The API has been intentionally kept simple, making linescan.py easy to use. Exam
 Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `None` or not given.
 
 > **New in v1.1.0: _endLine_ parameter changed to _endline_**  
-> **_endline_ parameter now accepts string "end"**
 
 #### [LineScan.rescan()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanrescan) ####
 * Parameters: `filename=None`
@@ -15,6 +14,13 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 > Update previous scan of _filename_ with changes from disk. If _filename_ is ommited, all stored files will be rescanned. If _filename_ has not been previously scanned, `False` will be returned unless `Exception` raising has been enabled.
 
 > **New in v1.1.0**
+
+#### [LineScan.cleanscans()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescancleanscans) ####
+* Parameters: `cleanscan=False`
+
+> If _cleanscan_ is set to `True`, new line characters will be removed from both ends of a line or block of text. New line characters are preserved by default.
+
+> **New in v1.2.0**
 
 #### [LineScan.clearscans()](https://github.com/le717/linescan.py/wiki/API-Documentation#linescanclearscans) ####
 * Parameters: N/A
