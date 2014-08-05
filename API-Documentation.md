@@ -17,13 +17,6 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 
 > **New in v1.1.0**
 
-#### [LineScan.cleanscans()](#linescancleanscans) ####
-* Parameters: `cleanscan=False`
-
-> If _cleanscan_ is set to `True`, new line characters will be removed from both ends of a line or block of text. New line characters are preserved by default.
-
-> **New in v1.2.0**
-
 #### [LineScan.clearscans()](#linescanclearscans) ####
 * Parameters: N/A
 
