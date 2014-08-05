@@ -1,6 +1,9 @@
 The API has been intentionally kept simple, making linescan.py easy to use. Example usage of these functions can be found in the [`examples`](https://github.com/le717/linescan.py/tree/master/examples) directory.
 
 #### class [linescan.LineScan()](#class-linescanlinescan) ####
+* Parameters: N/A
+
+> Instance this class to access any public methods.
 
 #### [LineScan.scan()](#linescanscan) ####
 * Parameters: `filename, lineno, endline=None, encoding=None`
