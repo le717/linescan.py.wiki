@@ -2,11 +2,13 @@ The API has been intentionally kept simple, making linescan.py easy to use. Exam
 
 #### class [linescan.LineScan()](#class-linescanlinescan) ####
 * Parameters: N/A
+* Return: N/A
 
-> Instance this class to access any public methods.
+> Instance this class to access all public methods.
 
 #### [LineScan.scan()](#linescanscan) ####
 * Parameters: `filename, lineno, endline=None, encoding=None`
+* Return: N/A
 
 > Scan line _lineno_ from a file named _filename_. Specifying  _endline_ will scan _filename_ from _lineno_ to _endline_. If _endline_ is the string "end", however, the file will be scanned starting at _lineno_ to the end of the file. _encoding_ is any [valid encoding](http://docs.python.org/3/library/codecs.html#standard-encodings).
 Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `None` or not given.
@@ -15,6 +17,7 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 
 #### [LineScan.rescan()](#linescanrescan) ####
 * Parameters: `filename=None`
+* Return: Updated line or lines, conditional `Exception` or `False` on error
 
 > Update previous scan of _filename_ with changes from disk. If _filename_ is ommited, all stored files will be rescanned. If _filename_ has not been previously scanned, `False` will be returned unless `Exception` raising has been enabled.
 
@@ -22,11 +25,13 @@ Defaults to the value of `locale.getpreferredencoding(False)` if parameter is `N
 
 #### [LineScan.clearscans()](#linescanclearscans) ####
 * Parameters: N/A
+* Return: N/A
 
 > Clear all previously stored readings. Run this if the scans are no longer needed or the maximum number of stored scans (`10`) will not be reached.
 
 #### [LineScan.showerrors()](#linescanshowerrors) ####
 * Parameters: `errorvalue=False`
+* Return: N/A
 
 > Option to raise an `Exception` upon any error. Setting _errorvalue_ to `True` will raise exceptions,
 while setting _errorvalue_ to `False` or leaving empty will restore default behavior (`return False`)
@@ -35,6 +40,7 @@ while setting _errorvalue_ to `False` or leaving empty will restore default beha
 
 #### [LineScan.debug()](#linescandebug) ####
 * Parameters:  `scannum=False, storednum=False, autoclear=True`
+* Return: Conditional based on parameters
 
 > If _scannum_ is set to `True`, the current number of stored scans will be returned as in integer. For a continually updated value, run inside a loop. _storednum_ is an integer value stating how many scans should be stored. This allows the default number of stored scans (namely, `10`) to be changed. Setting _storednum_ to `False` or omitting the parameter will reset the value. Setting _autoclear_ to `False` will disable automatic clearing of stored scans once the limit is reached. In effect, this will override any scan limit imposed. Omitting the parameter or restoring the default value will reactivate the automatic clearing. **Note: upon resetting the _autoclear_ parameter, all previous scans will be immediately cleared.**
 
