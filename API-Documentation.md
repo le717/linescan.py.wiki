@@ -1,0 +1,1 @@
+The API has been intentionally kept simple to make linescan.py easy to use. Example of these functions can be found in the [`tests`](https://github.com/le717/linescan.py/blob/master/tests/test_linescan.py) directory.
